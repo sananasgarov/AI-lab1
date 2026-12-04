@@ -64,3 +64,6 @@ predict("image.png")   # e.g. "cat"
 ```
 
 From the command line: `python predict.py image.png`.
+
+`predict` averages the model's probabilities for the image and its horizontal mirror
+(test-time augmentation). On the CIFAR-10 test set this gives 95.77% instead of 95.40%.
