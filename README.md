@@ -33,12 +33,11 @@ Full numbers are in [results.json](results.json); figures and discussion are in 
 | `lab3.py` | Tasks 1-4 as one script: data, models, training, evaluation |
 | `predict.py` | `predict(image)` returns the class name for a 32x32 RGB image |
 | `make_report.py` | Builds `report.pdf` from the results and figures |
-| `make_notebook.py` | Rebuilds the notebook from `lab3.py` and `predict.py` |
 | `model.keras` | Final trained model (the improved model) |
 | `baseline_model.keras` | Baseline model, for comparison |
 | `class_labels.json` | Class index to class name |
 | `results.json`, `history_*.csv` | Measured metrics and training history |
-| `figures/`, `figures_report/` | Plots: samples, class counts, training curves, confusion matrices, predictions |
+| `figures/` | Plots: samples, class counts, training curves, confusion matrices, predictions |
 | `report.pdf` | Lab report |
 
 ## How to run
